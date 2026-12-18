@@ -27,6 +27,11 @@
 
 ![BlueTerm 深色主机管理](docs/images/hosts-dark.png)
 
+### 3. 服务器监控面板
+独立监控视图，支持每 3s / 5s / 10s 自动采集多台主机 CPU、内存、网络收发实时折线图与磁盘占用。
+
+![BlueTerm 服务器监控面板](docs/images/monitor-light.png)
+
 ---
 
 ## 核心功能

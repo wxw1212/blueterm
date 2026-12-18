@@ -31,7 +31,8 @@ export function TitleBar() {
   } = useAppStore();
   const isLight = settings.theme === 'light-blue';
 
-  const appWindow = getCurrentWindow();
+  const isTauri = typeof window !== 'undefined' && '__TAURI_INTERNALS__' in window;
+  const appWindow = isTauri ? getCurrentWindow() : null;
 
   return (
     <header className="titlebar" data-tauri-drag-region>
@@ -139,21 +140,21 @@ export function TitleBar() {
 
         <button
           className="win-btn"
-          onClick={() => appWindow.minimize()}
+          onClick={() => appWindow?.minimize()}
           title="最小化"
         >
           <Minus size={14} />
         </button>
         <button
           className="win-btn"
-          onClick={() => appWindow.toggleMaximize()}
+          onClick={() => appWindow?.toggleMaximize()}
           title="最大化 / 还原"
         >
           <Maximize2 size={12} />
         </button>
         <button
           className="win-btn close"
-          onClick={() => appWindow.close()}
+          onClick={() => appWindow?.close()}
           title="关闭"
         >
           <X size={14} />
