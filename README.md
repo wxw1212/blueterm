@@ -17,13 +17,13 @@
 
 ## 界面预览
 
-### 1. 浅色模式 · SSH 终端与 SFTP 文件管理（默认主题）
-左侧为实时 SFTP 文件树（支持上传、下载、在线编辑、权限修改、新建目录/文件），右侧为多标签 `@xterm/xterm` 终端，支持同一 SSH 会话内开启多个子终端。
+### 1. 浅色模式 · 主机分组管理（默认主题）
+支持按分组管理服务器、TCP 连通性批量测速、导入 `~/.ssh/config`、右键快捷操作菜单、以及在搜索框直接输入 `ssh user@ip:port` 回车快速连接。
 
-![BlueTerm 浅色终端与 SFTP](docs/images/session-light.png)
+![BlueTerm 浅色主机管理](docs/images/hosts-light.png)
 
-### 2. 深色模式 · 主机分组管理与快速连接
-支持按分组管理服务器、TCP 连通性批量测速、导入 `~/.ssh/config`、以及在搜索框直接输入 `ssh user@ip:port` 回车快速连接。
+### 2. 深色模式 · 深海蓝主题
+标题栏右上角太阳/月亮按钮一键切换浅蓝 / 深海蓝主题，终端配色同步切换。
 
 ![BlueTerm 深色主机管理](docs/images/hosts-dark.png)
 
