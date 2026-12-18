@@ -43,7 +43,7 @@ jobs:
           workspaces: './src-tauri -> target'
 
       - name: Install frontend dependencies
-        run: npm ci
+        run: npm install --include=dev
 
       - name: Build and publish Tauri release
         uses: tauri-apps/tauri-action@v0
